@@ -45,9 +45,12 @@ Front-end Developer based in **Tashkent** with **3+ years of experience** buildi
   <img src="https://github-readme-stats-fast.vercel.app/api?username=Miraxtamov&theme=react&hide_border=true&include_all_commits=false&count_private=false" alt="Javohir's GitHub stats" height="165" />
   <img src="https://streak-stats.demolab.com?user=Miraxtamov&theme=react&hide_border=true" alt="GitHub Streak" height="165" />
 </p>
+
+<!--
 <p align="center">
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Miraxtamov&theme=react&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
 </p>
+-->
 
 ---
 
