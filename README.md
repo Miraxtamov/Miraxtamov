@@ -1,24 +1,64 @@
-# Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" height="30px">, I'm Javohir
+<div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?lines=Frontend+Developer)](https://github.com/Miraxtamov)
+# Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="28px" height="28px" alt="wave" />, I'm Javohir Miraxtamov
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">   <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>  </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a>  </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> </a>  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/2048px-Visual_Studio_Code_1.35_icon.svg.png" alt="sqlite" width="40" height="40"/>  </p>
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1200&color=61DAFB&center=true&vCenter=true&width=460&lines=Front-end+Developer;React+%7C+Next.js+%7C+TypeScript;POS%2C+ERP%2C+CRM+%26+Web+Apps)](https://github.com/Miraxtamov)
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Miraxtamov&theme=react&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Miraxtamov&theme=react&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Miraxtamov&theme=react&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+![Profile Views](https://komarev.com/ghpvc/?username=Miraxtamov&color=0077B5&style=flat-square&label=Profile+Views)
 
+</div>
 
-## 🌐 Socials:
-[![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/Miraxtamov) [![Telegram](https://img.shields.io/badge/Telegram-%231877F2.svg?logo=Telegram&logoColor=white)](https://t.me/Miraxtamov) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/javohir-miraxtamov) [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/javohirmiraxtamov) 
+---
 
-[![Sparkline](https://stars.medv.io/Naereen/badges.svg)](https://github.com/Miraxtamov)
-[![](https://visitcount.itsvg.in/api?id=Miraxtamov&icon=0&color=1)](https://github.com/Miraxtamov)
+### 👋 About Me
 
-<!---
-## 📊 Wakatime Stats
-[![wakatime](https://wakatime.com/badge/user/1f6d74cf-fc90-41af-b03b-487415997b63.svg)](https://github.com/Miraxtamov) <br /> <br />
-[![willianrod's wakatime stats](https://github-readme-stats.vercel.app/api/wakatime?username=Miraxtamov&theme=react&hide_border=true)](https://github.com/Miraxtamov) 
--->
+Front-end Developer based in **Tashkent** with **3+ years of experience** building responsive, scalable web applications with **React.js**, **Next.js**, and **TypeScript**.
+
+- 🏥 Currently building clinic **POS, ERP, and CRM** solutions at **Cognilabs Software Solutions**
+- 🍽️ Previously worked on restaurant POS ecosystems, QR menus & **Telegram Mini Apps** at **Atlasium**
+- ⚡ Focused on clean architecture, type-safe API integration (**TanStack Query**, **Orval**), and smooth UI/UX
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,sass,tailwind,mui,redux,electron" alt="Frontend Stack" />
+</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,azure,figma,firebase,postman" alt="Tools" />
+</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/Ant%20Design-0170FE?style=flat-square&logo=antdesign&logoColor=white" alt="Ant Design" />
+  <img src="https://img.shields.io/badge/TanStack%20Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" alt="TanStack Query" />
+  <img src="https://img.shields.io/badge/REST%20API-02569B?style=flat-square" alt="REST API" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+  <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="PWA" />
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira" />
+  <img src="https://img.shields.io/badge/Trello-0052CC?style=flat-square&logo=trello&logoColor=white" alt="Trello" />
+  <img src="https://img.shields.io/badge/Linear-5E6AD2?style=flat-square&logo=linear&logoColor=white" alt="Linear" />
+</p>
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Miraxtamov&theme=react&hide_border=true&include_all_commits=false&count_private=false" alt="Javohir's GitHub stats" height="165" />
+  <img src="https://streak-stats.demolab.com?user=Miraxtamov&theme=react&hide_border=true" alt="GitHub Streak" height="165" />
+</p>
+<p align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Miraxtamov&theme=react&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
+</p>
+
+---
+
+### 🌐 Socials
+
+<p align="left">
+  <a href="https://linkedin.com/in/javohir-miraxtamov"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://t.me/Miraxtamov"><img src="https://img.shields.io/badge/Telegram-%2326A5E4.svg?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://twitter.com/Miraxtamov"><img src="https://img.shields.io/badge/X-%23000000.svg?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://instagram.com/javohirmiraxtamov"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="mailto:miraxtamovjavohir@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
