@@ -59,7 +59,9 @@ Front-end Developer based in **Tashkent** with **3+ years of experience** buildi
 <p align="left">
   <a href="https://linkedin.com/in/javohir-miraxtamov"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://t.me/Miraxtamov"><img src="https://img.shields.io/badge/Telegram-%2326A5E4.svg?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <!--
   <a href="https://twitter.com/Miraxtamov"><img src="https://img.shields.io/badge/X-%23000000.svg?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://instagram.com/javohirmiraxtamov"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  -->
   <a href="mailto:miraxtamovjavohir@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
