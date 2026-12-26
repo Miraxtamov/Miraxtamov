@@ -4,8 +4,6 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1200&color=61DAFB&center=true&vCenter=true&width=460&lines=Front-end+Developer;React+%7C+Next.js+%7C+TypeScript;POS%2C+ERP%2C+CRM+%26+Web+Apps)](https://github.com/Miraxtamov)
 
-![Profile Views](https://komarev.com/ghpvc/?username=Miraxtamov&color=0077B5&style=flat-square&label=Profile+Views)
-
 </div>
 
 ---
